@@ -1,7 +1,9 @@
-# 🚀 Mirai School of Technology - AI Internship
+# 🚀 Mirai School of Technology - AI Internship - Assignment 6
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=00F7FF&center=true&vCenter=true&width=900&lines=Mirai+School+of+Technology+AI+Internship;AI+Automation+%7C+Full+Stack+Development;Generative+AI+Projects;Prompt+Engineering+%7C+n8n+Automation;Learning+%26+Building+Real+World+Applications" />
+  <p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&pause=1200&color=00F7FF&center=true&vCenter=true&width=950&lines=👋+Hello,+Haider+Mirza+Here!;🚀+AI+Developer+%7C+Full+Stack+Developer;💡+Building+Real+World+AI+Projects;🌍+Welcome+to+My+GitHub+Profile" />
+
+</p>
 </p>
 
 <p align="center">
@@ -62,12 +64,12 @@ The internship focused on building practical projects using modern AI tools inst
 ```
 📦 Mirai-school-of-technology-Ai-intership
 │
-├── Assigmnet1
-├── Assigmnet2
-├── Assigmnet3
+├── Assignment 1
+├── Assignment 2
+├── Assignment 3
+├── Assignment 5
 ├── .gitignore
 ├── .env
-├── Documentation
 └── README.md
 ```
 
