@@ -37,21 +37,11 @@ The internship focused on building practical projects using modern AI tools inst
 
 ---
 
-# 🚀 Technologies Used
+# 🚀 Technologies Used Till now
 
 ### 💻 Programming Languages
 
-- HTML5
-- CSS3
-- JavaScript
 - Python
-
-### ⚙️ Frameworks & Libraries
-
-- React.js
-- Node.js
-- Express.js
-- Bootstrap
 
 ### 🤖 AI & Automation
 
@@ -59,26 +49,11 @@ The internship focused on building practical projects using modern AI tools inst
 - OpenRouter
 - Prompt Engineering
 - AI Agents
-- n8n Automation
-- Lovable AI
-
-### 🛢 Database
-
-- MongoDB
-- MongoDB Atlas
+- Streamlit
 
 ### ☁️ Deployment
 
-- Netlify
-- Render
 - GitHub
-
-### 🛠 Tools
-
-- VS Code
-- Git
-- GitHub
-- Postman
 
 ---
 
@@ -87,66 +62,25 @@ The internship focused on building practical projects using modern AI tools inst
 ```
 📦 Mirai-school-of-technology-Ai-intership
 │
-├── Task 1
-├── Task 2
-├── Task 3
-├── Mini Projects
-├── AI Projects
-├── Full Stack Projects
+├── Assigmnet1
+├── Assigmnet2
+├── Assigmnet3
+├── .gitignore
+├── .env
 ├── Documentation
 └── README.md
 ```
 
 ---
 
-# ✨ Skills Gained
+# ✨ Skills Gained Till now
 
-✅ Prompt Engineering
+✅ Python
 
-✅ AI Automation
+✅ Streamlit
 
-✅ API Integration
+✅ Gemini Api
 
-✅ AI Workflow Design
-
-✅ MERN Stack Development
-
-✅ Git & GitHub
-
-✅ Deployment
-
-✅ Problem Solving
-
-✅ Team Collaboration
-
-✅ Debugging
-
----
-
-# 📚 Learning Outcomes
-
-During this internship I learned:
-
-- Building AI-powered applications
-- Using LLM APIs
-- Creating AI Automation workflows
-- Connecting multiple services using APIs
-- Developing responsive web applications
-- Deploying production-ready projects
-- Working with Git & GitHub
-- Writing clean and maintainable code
-
----
-
-# 🏆 Internship Highlights
-
-- 🚀 Built AI-powered projects
-- 🤖 Explored Generative AI tools
-- 🔗 Worked with APIs
-- ⚡ Created automation workflows
-- 🌐 Deployed live applications
-- 💻 Improved Full Stack Development skills
-- 📈 Enhanced problem-solving abilities
 
 ---
 
